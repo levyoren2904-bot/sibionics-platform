@@ -1,0 +1,530 @@
+{
+  "brand": {
+    "name": "SIBIONICS",
+    "tagline": "Continuous Glucose Monitoring – Smart, Accurate, Effortless"
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "howItWorks": "How It Works",
+    "compare": "Compare",
+    "app": "App",
+    "accuracy": "Accuracy",
+    "knowledge": "Knowledge Hub",
+    "support": "Support",
+    "contact": "Contact",
+    "cart": "Cart"
+  },
+  "hero": {
+    "headline": "Meet the Future of Glucose Monitoring",
+    "subheadline": "SIBIONICS GS1 sensor – 14 days of continuous monitoring, no calibration, no finger pricks. Real-time data straight to your phone.",
+    "ctaPrimary": "Buy Now",
+    "ctaSecondary": "How It Works",
+    "badge": "Real-time glucose data, without repeated finger pricks",
+    "stats": {
+      "timeInRangeLabel": "Time in range*",
+      "timeInRangeContext": "On a typical day",
+      "sensorDurationLabel": "Sensor wear period",
+      "sensorDurationSuffix": "days in a row",
+      "disclaimer": "Sample data for illustration only",
+      "currentLabel": "Current glucose level",
+      "inRangeBadge": "In range",
+      "trendText": "+3mg/dL over 15 minutes",
+      "realtimeLabel": "Real time",
+      "sensorSubtitle": "Continuous readings every minute",
+      "sensorActiveBadge": "Sensor active · Day 8/14"
+    }
+  },
+  "valueStrip": {
+    "duration": "14-Day Wear",
+    "durationDesc": "One sensor, two full weeks of continuous monitoring",
+    "painless": "Painless",
+    "painlessDesc": "Simple, painless application in seconds",
+    "realtime": "Real-Time Data",
+    "realtimeDesc": "Continuous updates every minute directly to the app",
+    "app": "Smart App",
+    "appDesc": "Trend analysis, smart alerts, and data sharing"
+  },
+  "audiences": {
+    "title": "Who Is It For?",
+    "subtitle": "Whether you manage diabetes or want to optimize your health – SIBIONICS is for you",
+    "diabetes": {
+      "title": "Diabetes Management",
+      "description": "An accurate and convenient tool for continuous glucose monitoring. Suitable for Type 1, Type 2 diabetes and insulin users.",
+      "cta": "Learn More"
+    },
+    "lifestyle": {
+      "title": "Lifestyle & Wellness",
+      "description": "Discover how nutrition, exercise, and sleep affect your glucose levels. A powerful tool for health optimization.",
+      "cta": "Discover More"
+    }
+  },
+  "productSpotlight": {
+    "title": "SIBIONICS GS1",
+    "subtitle": "The Game-Changing Sensor",
+    "description": "A compact and smart CGM sensor that provides accurate glucose data for 14 consecutive days, without calibration and without disrupting your daily routine.",
+    "feature1": "14 consecutive days of use",
+    "feature2": "Water resistant (IP28)",
+    "feature3": "No calibration required",
+    "feature4": "High accuracy (low MARD)",
+    "cta": "Learn More"
+  },
+  "appExperience": {
+    "title": "Your Glucose Management App",
+    "subtitle": "All the data, in real-time, on one screen",
+    "feature1": {
+      "title": "Real-Time Graph",
+      "description": "View your glucose levels on an intuitive graph with continuous updates"
+    },
+    "feature2": {
+      "title": "Smart Alerts",
+      "description": "Receive personalized alerts for high and low levels"
+    },
+    "feature3": {
+      "title": "Data Sharing",
+      "description": "Easily share data with your doctor or family members"
+    },
+    "feature4": {
+      "title": "Detailed Reports",
+      "description": "Professional reports for trend analysis and treatment adjustments"
+    },
+    "downloadTitle": "Download the App",
+    "appStore": "App Store",
+    "googlePlay": "Google Play"
+  },
+  "trust": {
+    "title": "Uncompromising Quality and Trust",
+    "subtitle": "SIBIONICS meets the highest standards of safety and accuracy",
+    "regulation": {
+      "title": "International Compliance",
+      "description": "Meets strict regulatory requirements for medical devices"
+    },
+    "accuracy": {
+      "title": "Proven Accuracy",
+      "description": "High performance in clinical studies with low MARD"
+    },
+    "privacy": {
+      "title": "Privacy & Data Security",
+      "description": "Your data is encrypted and protected according to advanced security standards"
+    },
+    "support": {
+      "title": "Local Support",
+      "description": "Local support with a professional team and service offices"
+    }
+  },
+  "knowledgeTeaser": {
+    "title": "Knowledge Hub",
+    "subtitle": "Professional articles to help you understand the world of glucose monitoring",
+    "cta": "View All Articles"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers to the most common questions about SIBIONICS",
+    "q1": "How long does the sensor last?",
+    "a1": "The SIBIONICS GS1 sensor operates continuously for 14 days from activation. After that, it needs to be replaced with a new sensor.",
+    "q2": "Is it painful?",
+    "a2": "No. The sensor is applied using a special applicator that performs a quick, nearly painless application. Most users report feeling nothing.",
+    "q3": "Can I shower and swim with the sensor?",
+    "a3": "Yes. The sensor is water resistant to IP28 standard and is suitable for bathing, swimming, and physical activity.",
+    "q4": "Does it require calibration?",
+    "a4": "No. The SIBIONICS GS1 sensor comes factory-calibrated and does not require any additional calibration from the user.",
+    "q5": "Is the sensor suitable for children?",
+    "a5": "The sensor is intended for adult use. For use in children, please consult with the treating physician.",
+    "q6": "Which devices is the app compatible with?",
+    "a6": "The SIBIONICS app is compatible with iPhone (iOS 13+) and Android devices (8.0+) with Bluetooth 4.0 and above support."
+  },
+  "finalCta": {
+    "title": "Ready to Get Started?",
+    "subtitle": "Join thousands of users already using SIBIONICS GS1 for smart glucose monitoring",
+    "cta": "Buy Now",
+    "secondaryCta": "Talk to Us"
+  },
+  "shop": {
+    "title": "Shop",
+    "subtitle": "Choose the right product for you",
+    "filters": "Filters",
+    "sortBy": "Sort by",
+    "allProducts": "All Products",
+    "sensors": "Sensors",
+    "accessories": "Accessories",
+    "addToCart": "Add to Cart",
+    "outOfStock": "Out of Stock",
+    "trustBadge1": "Free Shipping",
+    "trustBadge2": "Full Warranty",
+    "trustBadge3": "Secure Payment",
+    "trustBadge4": "Local Support"
+  },
+  "product": {
+    "gs1": {
+      "name": "SIBIONICS GS1 – CGM Sensor",
+      "shortDescription": "14-day continuous glucose monitoring sensor",
+      "price": "299",
+      "currency": "₪",
+      "addToCart": "Add to Cart",
+      "buyNow": "Buy Now",
+      "highlights": {
+        "title": "Key Features",
+        "h1": "14 consecutive days of use",
+        "h2": "No calibration needed",
+        "h3": "Water resistant IP28",
+        "h4": "Free smart app included"
+      },
+      "boxContents": {
+        "title": "What's in the Box?",
+        "item1": "SIBIONICS GS1 Sensor",
+        "item2": "Single-use applicator",
+        "item3": "Quick start guide",
+        "item4": "Safety booklet",
+        "item5": "Warranty card"
+      },
+      "appIntegration": {
+        "title": "Works with the App",
+        "description": "Connect the sensor to the SIBIONICS app in seconds and receive real-time glucose data, personalized alerts, and detailed reports."
+      },
+      "accuracy": {
+        "title": "Accuracy You Can Trust",
+        "description": "SIBIONICS GS1 has been proven in clinical studies to have high accuracy with low MARD, providing reliable data for daily glucose management."
+      },
+      "safety": {
+        "title": "Safety",
+        "description": "The sensor meets all regulatory safety requirements and is suitable for daily use. Follow the installation and usage instructions.",
+        "disclaimer": "This product does not replace professional medical advice. For any medical questions, consult your physician."
+      },
+      "faq": {
+        "title": "Product FAQ",
+        "q1": "How many sensors come in a package?",
+        "a1": "Each package contains one GS1 sensor for 14 days.",
+        "q2": "What is the shipping time?",
+        "a2": "Shipping within 3-5 business days throughout Israel.",
+        "q3": "Is there a return policy?",
+        "a3": "Yes. Unopened products can be returned within 14 days of receipt."
+      }
+    }
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "Three simple steps to start monitoring your glucose",
+    "step1": {
+      "title": "Apply the Sensor",
+      "description": "Place the applicator on the back of your arm and press. The application is quick, simple, and nearly painless. The small, discreet sensor stays in place for 14 days."
+    },
+    "step2": {
+      "title": "Connect the App",
+      "description": "Download the SIBIONICS app and scan the sensor. Within seconds, you'll start receiving glucose data directly on your phone screen."
+    },
+    "step3": {
+      "title": "Track and Manage",
+      "description": "View real-time data, receive smart alerts, analyze trends, and share reports with your doctor – all from the app."
+    },
+    "cta": "Buy Now and Get Started"
+  },
+  "compare": {
+    "title": "CGM System Comparison",
+    "subtitle": "See how SIBIONICS GS1 compares to other glucose monitoring systems",
+    "feature": "Feature",
+    "sibionics": "SIBIONICS GS1",
+    "competitorA": "Competitor A",
+    "competitorB": "Competitor B",
+    "duration": "Wear Duration",
+    "durationVal": "14 days",
+    "durationA": "10 days",
+    "durationB": "14 days",
+    "calibration": "Calibration",
+    "calibrationVal": "Not required",
+    "calibrationA": "Required 2x/day",
+    "calibrationB": "Not required",
+    "waterproof": "Water Resistance",
+    "waterprofVal": "IP28",
+    "waterproofA": "IP27",
+    "waterproofB": "IP28",
+    "warmup": "Warm-up Time",
+    "warmupVal": "60 minutes",
+    "warmupA": "120 minutes",
+    "warmupB": "60 minutes",
+    "alerts": "Smart Alerts",
+    "alertsVal": "Yes",
+    "alertsA": "Yes",
+    "alertsB": "Yes",
+    "sharing": "Data Sharing",
+    "sharingVal": "Yes – Unlimited",
+    "sharingA": "Up to 5 people",
+    "sharingB": "Up to 10 people",
+    "price": "Estimated Price",
+    "priceVal": "₪299",
+    "priceA": "₪350",
+    "priceB": "₪400",
+    "cta": "Choose SIBIONICS GS1"
+  },
+  "appPage": {
+    "title": "The SIBIONICS App",
+    "subtitle": "A smart tool for managing your glucose – anywhere, anytime",
+    "features": {
+      "realtime": {
+        "title": "Real-Time Tracking",
+        "description": "Watch your glucose levels update on an intuitive graph with data every minute"
+      },
+      "alerts": {
+        "title": "Customizable Alerts",
+        "description": "Set upper and lower thresholds and get instant alerts when glucose levels deviate"
+      },
+      "sharing": {
+        "title": "Share with Caregivers",
+        "description": "Share your data in real-time with family members and doctors"
+      },
+      "reports": {
+        "title": "Reports & Insights",
+        "description": "Professional AGP reports, averages, time in range, and more – all at a glance"
+      },
+      "history": {
+        "title": "Full History",
+        "description": "Access all your historical data with advanced search and filtering capabilities"
+      },
+      "notes": {
+        "title": "Notes & Tags",
+        "description": "Add notes to events like meals, exercise, and insulin dosing"
+      }
+    },
+    "download": "Download Now",
+    "compatibility": "Compatible with iOS 13+ and Android 8.0+"
+  },
+  "accuracyPage": {
+    "title": "Accuracy You Can Trust",
+    "subtitle": "SIBIONICS GS1 has been rigorously tested in clinical studies and demonstrated excellent performance",
+    "mard": {
+      "title": "What is MARD?",
+      "description": "MARD (Mean Absolute Relative Difference) is the accepted standard for evaluating CGM system accuracy. The lower the value, the more accurate the system.",
+      "value": "SIBIONICS GS1 MARD",
+      "result": "Less than 9%",
+      "comparison": "Leading CGM systems on the market show MARD in the range of 8.5%-11%"
+    },
+    "clarke": {
+      "title": "Clarke Error Grid",
+      "description": "The Clarke Error Grid is a standard tool for evaluating clinical accuracy of glucose measurements. Zone A represents excellent clinical accuracy, and Zone B represents acceptable clinical accuracy.",
+      "zoneA": "Zone A+B",
+      "zoneAValue": "Over 98%",
+      "zoneADesc": "of readings fall within the clinical accuracy zone"
+    },
+    "performance": {
+      "title": "Performance Over Time",
+      "description": "The sensor maintains consistent accuracy throughout all 14 days of use, including the first and last days.",
+      "day1": "Day 1",
+      "day7": "Day 7",
+      "day14": "Day 14",
+      "consistent": "Consistent Accuracy"
+    },
+    "disclaimer": "Data is based on clinical studies. Results may vary between users. CGM systems do not replace capillary blood tests for critical treatment decisions."
+  },
+  "knowledge": {
+    "title": "Knowledge Hub",
+    "subtitle": "Professional articles, research, and guides for the world of glucose monitoring",
+    "searchPlaceholder": "Search articles...",
+    "categories": {
+      "all": "All",
+      "basics": "Basics",
+      "diabetes": "Diabetes",
+      "performance": "Performance & Lifestyle",
+      "product": "Product",
+      "research": "Research"
+    },
+    "readingTime": "min read",
+    "medicalReview": "Medically Reviewed",
+    "relatedArticles": "Related Articles",
+    "backToHub": "Back to Knowledge Hub",
+    "articlesCount": "articles"
+  },
+  "support": {
+    "title": "Support Center",
+    "subtitle": "We're here to help you every step of the way",
+    "setup": {
+      "title": "Setup & Activation",
+      "description": "Guides for sensor installation and app activation",
+      "guide1": "Step-by-step sensor installation",
+      "guide1Content": "1. Clean the area on the back of your arm with alcohol. 2. Remove the applicator cap. 3. Place the applicator on the skin and press firmly. 4. Remove the applicator – the sensor stays in place. 5. Open the app and scan the sensor.",
+      "guide2": "Connecting the app",
+      "guide2Content": "1. Download the SIBIONICS app from the App Store or Google Play. 2. Create a new account or sign in. 3. Tap 'Connect new sensor'. 4. Bring your phone close to the sensor. 5. Wait for the successful connection message."
+    },
+    "troubleshooting": {
+      "title": "Troubleshooting",
+      "description": "Solutions to common issues",
+      "issue1": "Sensor won't connect",
+      "issue1Content": "Make sure Bluetooth is enabled on your device. Try closing and reopening the app. Make sure the sensor has been activated (there is a 60-minute warm-up period). If the problem persists, contact support.",
+      "issue2": "Abnormal readings",
+      "issue2Content": "Check that the sensor is properly attached and hasn't shifted. Slight deviations may occur in the first days. Avoid pressure on the sensor (e.g., sleeping on that side). If the issue persists, contact support."
+    },
+    "safety": {
+      "title": "Safety",
+      "description": "Important safety information",
+      "info1": "Safety guidelines",
+      "info1Content": "Do not use the sensor if the packaging is damaged. Do not reuse a removed sensor. Keep away from MRI, CT, and diathermy treatments. Change the application site with each new sensor. In case of skin irritation, remove the sensor and consult a doctor.",
+      "info2": "Important warnings",
+      "info2Content": "This product does not replace capillary blood tests. Do not make treatment decisions based solely on sensor data. Consult your doctor before changing treatment. The product is intended for use by adults 18 and over."
+    },
+    "contactCta": "Couldn't find an answer? Contact us"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to help you with any question",
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "subject": "Subject",
+      "subjectOptions": {
+        "general": "General Inquiry",
+        "support": "Technical Support",
+        "order": "Existing Order",
+        "partnership": "Partnership",
+        "other": "Other"
+      },
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Message sent successfully! We'll get back to you soon."
+    },
+    "info": {
+      "title": "Contact Information",
+      "email": "support@sibionics.co.il",
+      "phone": "1-800-SIBIONICS",
+      "hours": "Sun–Thu, 09:00–18:00",
+      "address": "Tel Aviv, Israel"
+    }
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "emptyDescription": "You haven't added any products yet. Explore our products in the shop.",
+    "goToShop": "Go to Shop",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "shippingFree": "Free",
+    "total": "Total",
+    "checkout": "Checkout",
+    "continueShopping": "Continue Shopping",
+    "remove": "Remove",
+    "quantity": "Quantity"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "steps": {
+      "info": "Details",
+      "shipping": "Shipping",
+      "payment": "Payment",
+      "confirmation": "Confirmation"
+    },
+    "info": {
+      "title": "Customer Details",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "city": "City",
+      "zipCode": "Zip Code",
+      "continue": "Continue to Shipping"
+    },
+    "shipping": {
+      "title": "Shipping Method",
+      "standard": "Standard Shipping (5-7 business days)",
+      "standardPrice": "Free",
+      "express": "Express Shipping (2-3 business days)",
+      "expressPrice": "₪29",
+      "continue": "Continue to Payment",
+      "back": "Back"
+    },
+    "payment": {
+      "title": "Payment Details",
+      "cardNumber": "Card Number",
+      "cardExpiry": "Expiry",
+      "cardCvc": "CVV",
+      "cardName": "Cardholder Name",
+      "pay": "Pay Now",
+      "back": "Back",
+      "secure": "Secure and encrypted payment"
+    },
+    "confirmation": {
+      "title": "Order Confirmed!",
+      "subtitle": "Thank you for your purchase",
+      "orderNumber": "Order Number",
+      "emailSent": "Order confirmation sent to your email",
+      "summary": "Order Summary",
+      "backToHome": "Back to Home",
+      "continueShopping": "Continue Shopping"
+    },
+    "orderSummary": "Order Summary"
+  },
+  "footer": {
+    "description": "SIBIONICS – Smart and accurate continuous glucose monitoring (CGM) system for diabetes management and a healthy lifestyle.",
+    "products": "Products",
+    "company": "Company",
+    "resources": "Resources",
+    "legal": "Legal",
+    "about": "About",
+    "careers": "Careers",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "accessibility": "Accessibility",
+    "copyright": "© 2026 SIBIONICS. All rights reserved.",
+    "disclaimer": "The information on this website does not constitute medical advice. Consult a physician before making health decisions."
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "buyNow": "Buy Now",
+    "readMore": "Read More",
+    "viewAll": "View All",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "Error",
+    "medicalDisclaimer": "The information presented does not constitute medical advice and does not replace consultation with a qualified physician. For any medical question or issue, please consult your doctor."
+  },
+  "dayTimeline": {
+    "title": "A Day with SIBIONICS GS1",
+    "subtitle": "What does a real day with continuous monitoring look like? From the first coffee to bedtime – the app helps you understand what happens in your body throughout the day.",
+    "events": {
+      "morning": {
+        "title": "Quiet Morning",
+        "description": "First check of the day – glucose is stable after the night, before coffee and breakfast."
+      },
+      "lunch": {
+        "title": "After Lunch",
+        "description": "The app shows a moderate rise after the meal – learning which foods have a stronger impact."
+      },
+      "workout": {
+        "title": "Evening Workout",
+        "description": "During the workout you see a controlled drop in glucose and a gradual return to target range."
+      },
+      "night": {
+        "title": "Before Sleep",
+        "description": "Making sure glucose is in a safe range for the night – peace of mind until morning."
+      }
+    },
+    "disclaimer": "* The examples shown are for illustration only and do not reflect actual user data."
+  },
+  "testimonials": {
+    "title": "Real People, Real Data",
+    "subtitle": "Stories from people balancing diabetes, careers, and training – with more certainty and fewer guesses. No empty promises, just real-life experience.",
+    "items": {
+      "1": {
+        "name": "Noa, 32",
+        "role": "Type 1 Diabetes · Tech",
+        "text": "For the first time I feel I truly understand what's happening in my body throughout the day. Alerts and graphs gave me peace of mind between meetings, workouts and travel."
+      },
+      "2": {
+        "name": "Amir, 45",
+        "role": "Type 2 Diabetes · Executive",
+        "text": "After a month with the sensor I learned which meals derail me and where I need to adjust. My conversation with my doctor shifted from stressful to collaborative and data-driven."
+      },
+      "3": {
+        "name": "Shira, 28",
+        "role": "Long-distance runner",
+        "text": "With SIBIONICS I found the right balance between carbs and training. I feel much more confident before a marathon when I can see the data in real time."
+      }
+    }
+  },
+  "loading": {
+    "title": "Loading glucose data...",
+    "subtitle": "Connecting the sensor, syncing your data, preparing a smarter experience."
+  }
+}
